@@ -351,6 +351,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "double-layer-wood-bead-tree-of-life-necklace",
+    title: "Double Layer Wood Bead Tree of Life Pendant Necklace",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Gift Idea",
+    note: "A handmade boho necklace: two waxed cotton cords strung with dark wood beads and antique-gold metal accents, carrying a large openwork Celtic tree of life medallion.",
+    stylingNotes:
+      "The bronze-tone pendant is about 1.4 inches (35 mm) across, so it is a real statement piece. The cord adjusts from about 8 to 20 inches, short like a choker or long over a sweater. Its earthy wood-and-cord look suits casual, festival and western outfits, and it works for men as well as women.",
+    whoFor:
+      "An affordable, unisex gift for nature lovers, boho dressers, a partner, mom, grandma or daughter, and an easy stocking stuffer.",
+    careTip:
+      "Keep the wood beads and cord dry, take it off before showering or swimming, and store it hanging or laid flat so the cords don't kink.",
+    amazonUrl: "https://link.amazon/B0gIclwJZ",
+    image: {
+      src: "/images/products/double-layer-wood-bead-tree-of-life-necklace.png",
+      alt: "Two-strand black cord necklace with wood beads and a bronze openwork tree of life pendant",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "more-less-antler-jewelry-stand",
     title: "MORE&LESS Antler Tree Jewelry Display Stand",
     category: "organizers-travel",
