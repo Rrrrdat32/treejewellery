@@ -179,6 +179,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "abalone-teardrop-tree-of-life-necklace",
+    title: "Sterling Silver Tree of Life Teardrop Necklace with Abalone Shell",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "A slender S925 sterling silver teardrop framing a leafy tree of life over iridescent abalone shell that shifts between peacock blue, teal and green.",
+    stylingNotes:
+      "The pendant is about 0.63 x 1.3 inches, a long, narrow shape that lengthens the neckline. It hangs from a 20 inch stainless box chain with a 2 inch extender. The same tree also comes as a locket, a keepsake urn pendant, and with moonstone, obsidian, turquoise, opal or birthstone settings.",
+    whoFor:
+      "A meaningful family-tree gift for a mother, wife, friend or yourself, especially for anyone who loves ocean colours. It comes in a gift box with a jewelry cleaning cloth.",
+    careTip:
+      "Keep the shell away from water, perfume and lotion, clean only the silver with the included cloth, and store it flat in its box so the inlay is protected.",
+    amazonUrl: "https://link.amazon/B00Tc6Ydr",
+    image: {
+      src: "/images/products/abalone-teardrop-tree-of-life-necklace.png",
+      alt: "Silver teardrop tree of life pendant with blue-green abalone shell on a box chain",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
