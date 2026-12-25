@@ -372,6 +372,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "amethyst-teardrop-tree-of-life-necklace",
+    title: "Tree of Life Amethyst Teardrop Crystal Pendant Necklace",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "A teardrop of deep purple amethyst wrapped in silver-tone tree of life branches, a slender figure rising from the roots into the crown.",
+    stylingNotes:
+      "The pendant is about 0.8 x 1.21 inches and hangs from a 20 inch stainless box chain with a 2 inch extender, so it works layered over knitwear or on its own with an open neckline. It also comes in turquoise, moonstone, obsidian, malachite, aventurine, carnelian and rose quartz, in heart, teardrop or crescent shapes.",
+    whoFor:
+      "Crystal lovers and anyone drawn to nature and meaning in their jewelry. It arrives in a gift box with a polishing cloth, ready for birthdays, Christmas, Mother's Day or Valentine's Day.",
+    careTip:
+      "Wipe the setting with the included polishing cloth, keep the stone out of long direct sunlight so amethyst keeps its colour, and take it off before swimming or showering.",
+    amazonUrl: "https://link.amazon/B04aqEdlR",
+    image: {
+      src: "/images/products/amethyst-teardrop-tree-of-life-necklace.png",
+      alt: "Purple amethyst teardrop pendant wrapped in silver tree of life branches with a figure",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "more-less-antler-jewelry-stand",
     title: "MORE&LESS Antler Tree Jewelry Display Stand",
     category: "organizers-travel",
