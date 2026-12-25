@@ -5,6 +5,8 @@ import { getGuide, guides } from "@/data/guides";
 import { getProduct, type Product } from "@/data/products";
 import { ProductCard } from "@/components/ProductCard";
 import { Disclosure } from "@/components/Disclosure";
+import { JsonLd } from "@/components/JsonLd";
+import { site } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -32,6 +34,28 @@ export default async function GuidePage({ params }: Props) {
 
   return (
     <article>
+      <JsonLd
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: guide.title,
+            description: guide.excerpt,
+            mainEntityOfPage: site.url + "/guides/" + guide.slug,
+            author: { "@type": "Organization", name: site.name, url: site.url },
+            publisher: { "@type": "Organization", name: site.name, url: site.url },
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: site.url },
+              { "@type": "ListItem", position: 2, name: "Guides", item: site.url + "/guides" },
+              { "@type": "ListItem", position: 3, name: guide.title, item: site.url + "/guides/" + guide.slug },
+            ],
+          },
+        ]}
+      />
       <header className="mx-3 mt-4 leaf bg-sage sm:mx-5 2xl:mx-auto 2xl:max-w-site">
         <div className="mx-auto max-w-3xl px-5 py-16 text-center lg:py-20">
           <nav aria-label="Breadcrumb" className="text-xs font-medium text-ink/40">
