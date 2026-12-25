@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  @apply bg-cream font-sans text-ink;
+}
+
+::selection {
+  background: #e3c48a;
+  color: #1e1c1a;
+}
+
+.legal h2 {
+  @apply pt-6 font-serif text-2xl text-bark;
+}
+
+.legal a {
+  @apply text-forest underline decoration-gold/50 underline-offset-4;
+}
+
+.legal ul {
+  @apply list-disc space-y-2 pl-5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
