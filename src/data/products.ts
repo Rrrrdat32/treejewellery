@@ -326,6 +326,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "boho-leather-wrap-tree-of-life-bracelet",
+    title: "Boho Multi-Layer Leather Wrap Cuff Bracelet with Tree of Life Charm",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Gift Idea",
+    note: "Four stacked strands in one cuff: metallic leather, a sparkling rhinestone band, a braided cord and a beaded row of pearls, all anchored by an openwork tree of life disc.",
+    stylingNotes:
+      "It gives the look of a full bracelet stack in a single piece, so it lifts jeans and a tee, a sweater or a sundress. The 7.67 inch cuff fits roughly 5.5 to 6.5 inch wrists and closes with an easy magnetic-style clasp. Shown in silver grey; it also comes in black, brown, beige, blue, green and gold mixes.",
+    whoFor:
+      "A low-cost gift that still feels special, for a mom, sister, wife or adult daughter who loves boho and western style. Great as a stocking stuffer or a little birthday extra.",
+    careTip:
+      "Keep the leather dry and away from perfume and lotion, wipe it with a soft dry cloth, and store it flat so the layers keep their shape.",
+    amazonUrl: "https://link.amazon/B08rCgucc",
+    image: {
+      src: "/images/products/boho-leather-wrap-tree-of-life-bracelet.png",
+      alt: "Silver grey multi-layer leather wrap bracelet with rhinestones, pearls and a tree of life disc",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
