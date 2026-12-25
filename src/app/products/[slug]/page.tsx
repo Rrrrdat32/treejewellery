@@ -9,6 +9,7 @@ import { ProductCard } from "@/components/ProductCard";
 import { AmazonButton } from "@/components/AmazonButton";
 import { Disclosure } from "@/components/Disclosure";
 import { Reveal } from "@/components/Reveal";
+import { ShopAllButton } from "@/components/ShopAllButton";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -33,7 +34,7 @@ export default async function ProductPage({ params }: Props) {
   const category = getCategory(product.category);
   const related = products
     .filter((p) => p.slug !== product.slug && (p.category === product.category || p.secondaryCategories?.includes(product.category)))
-    .slice(0, 4);
+    .slice(0, 3);
   const relatedGuides = guides.filter((g) => g.relatedProducts.includes(product.slug));
 
   const details = [
@@ -45,7 +46,7 @@ export default async function ProductPage({ params }: Props) {
   return (
     <>
       <section className="mx-auto max-w-site px-5 py-12 lg:px-8 lg:py-16">
-        <nav aria-label="Breadcrumb" className="text-[10px] uppercase tracking-[0.25em] text-ink/40">
+        <nav aria-label="Breadcrumb" className="text-xs font-medium text-ink/40">
           <Link href="/" className="hover:text-forest">Home</Link>
           <span className="mx-2">/</span>
           {category && (
@@ -59,42 +60,41 @@ export default async function ProductPage({ params }: Props) {
 
         <div className="mt-10 grid gap-12 lg:grid-cols-2 lg:gap-20">
           <Reveal>
-            <ProductImage product={product} priority sizes="(min-width: 1024px) 50vw, 100vw" className="ring-1 ring-ink/5" />
+            <ProductImage product={product} priority sizes="(min-width: 1024px) 50vw, 100vw" className="ring-1 ring-bark/10" />
           </Reveal>
           <Reveal delay={0.1} className="lg:pt-6">
             <div className="flex flex-wrap items-center gap-3">
-              {category && <span className="text-[10px] uppercase tracking-luxe text-forest">{category.name}</span>}
+              {category && <span className="inline-flex rounded-full bg-forest/10 px-3.5 py-1.5 text-xs font-medium text-forest">{category.name}</span>}
               {product.badge && (
-                <span className="border border-gold/40 px-2.5 py-1 text-[10px] uppercase tracking-[0.2em] text-ink">{product.badge}</span>
+                <span className="rounded-full bg-moss px-3.5 py-1.5 text-xs font-medium text-cream">{product.badge}</span>
               )}
             </div>
-            <h1 className="mt-5 font-serif text-4xl leading-tight text-ink sm:text-5xl">{product.title}</h1>
-            <p className="mt-4 text-xs uppercase tracking-[0.25em] text-ink/50">
-              Price tier: <span className="text-forest">{product.priceTier}</span>
-            </p>
-            <p className="mt-6 font-serif text-2xl italic leading-relaxed text-ink/80">{product.note}</p>
+            <h1 className="mt-5 font-serif text-4xl font-medium leading-tight text-moss sm:text-5xl">{product.title}</h1>
+            <p className="mt-4 inline-flex rounded-full bg-gold/15 px-3.5 py-1.5 text-xs font-medium text-bark">Price tier: {product.priceTier}</p>
+            <p className="mt-6 font-serif text-2xl italic leading-relaxed text-moss/80">{product.note}</p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
               <AmazonButton url={product.amazonUrl} />
               <span className="text-xs text-ink/45">Check the current price and options on Amazon.</span>
             </div>
             <Disclosure className="mt-6" />
 
-            <dl className="mt-12 divide-y divide-ink/10 border-y border-ink/10">
-              {details.map((d) => (
-                <div key={d.title} className="grid gap-2 py-6 sm:grid-cols-[10rem_1fr]">
-                  <dt className="text-[10px] uppercase tracking-[0.25em] text-forest">{d.title}</dt>
-                  <dd className="text-[15px] leading-relaxed text-ink/70">{d.text}</dd>
+            <div className="mt-12 grid gap-3">
+              {details.map((d, i) => (
+                <div key={d.title} className={`${i % 2 ? "leaf-alt" : "leaf"} bg-sage/70 p-6`}>
+                  <h2 className="font-serif text-lg italic text-bark">{d.title}</h2>
+                  <p className="mt-2 text-[15px] leading-relaxed text-ink/75">{d.text}</p>
                 </div>
               ))}
-            </dl>
+            </div>
+            <ShopAllButton variant="outline" className="mt-8" />
 
             {relatedGuides.length > 0 && (
               <div className="mt-10">
-                <p className="text-[10px] uppercase tracking-[0.25em] text-ink/45">Featured in</p>
+                <p className="text-xs font-medium text-ink/45">Featured in</p>
                 <ul className="mt-3 space-y-2">
                   {relatedGuides.map((g) => (
                     <li key={g.slug}>
-                      <Link href={`/guides/${g.slug}`} className="font-serif text-xl text-ink underline decoration-gold/40 underline-offset-4 hover:text-forest">
+                      <Link href={`/guides/${g.slug}`} className="font-serif text-xl font-medium text-moss underline decoration-gold/40 underline-offset-4 hover:text-forest">
                         {g.title}
                       </Link>
                     </li>
@@ -107,10 +107,10 @@ export default async function ProductPage({ params }: Props) {
       </section>
 
       {related.length > 0 && (
-        <section className="border-t border-ink/5 bg-white">
+        <section className="mx-3 leaf-alt bg-sage/70 sm:mx-5 2xl:mx-auto 2xl:max-w-site">
           <div className="mx-auto max-w-site px-5 py-20 lg:px-8">
-            <h2 className="font-serif text-3xl text-ink sm:text-4xl">You may also like</h2>
-            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <h2 className="font-serif text-3xl font-medium text-moss sm:text-4xl">You may also like</h2>
+            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((p) => (
                 <ProductCard key={p.slug} product={p} />
               ))}
