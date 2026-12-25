@@ -37,14 +37,14 @@ export default async function CategoryPage({ params }: Props) {
 
   return (
     <>
-      <section className="border-b border-bark/10 bg-white">
+      <section className="mx-3 mt-4 leaf bg-sage sm:mx-5 2xl:mx-auto 2xl:max-w-site">
         <div className="mx-auto grid max-w-site gap-10 px-5 py-16 lg:grid-cols-[1fr_auto] lg:items-end lg:px-8 lg:py-20">
           <Reveal>
-            <nav aria-label="Breadcrumb" className="text-[10px] uppercase tracking-[0.25em] text-ink/40">
+            <nav aria-label="Breadcrumb" className="text-xs font-medium text-ink/40">
               <Link href="/" className="hover:text-forest">Home</Link> <span className="mx-2">/</span> {category.shortName}
             </nav>
-            <p className="mt-8 text-[10px] uppercase tracking-luxe text-bark">{category.kicker}</p>
-            <h1 className="mt-4 font-serif text-5xl leading-tight text-ink sm:text-6xl">{category.name}</h1>
+            <p className="mt-8 inline-flex rounded-full bg-forest/10 px-3.5 py-1.5 text-xs font-medium text-forest">{category.kicker}</p>
+            <h1 className="mt-4 font-serif text-5xl font-medium leading-tight text-moss sm:text-6xl">{category.name}</h1>
             <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-ink/60">{category.intro}</p>
             {isPendants && <ShopAllButton className="mt-8" />}
           </Reveal>
@@ -61,16 +61,16 @@ export default async function CategoryPage({ params }: Props) {
                 href={`/guides/${g.slug}`}
                 className="group flex flex-col border border-bark/10 bg-white p-8 transition hover:border-forest/40"
               >
-                <span className="text-[10px] uppercase tracking-[0.3em] text-bark">{g.label} · {g.readTime}</span>
-                <h2 className="mt-4 font-serif text-2xl text-ink">{g.title}</h2>
+                <span className="text-xs font-medium text-bark">{g.label} · {g.readTime}</span>
+                <h2 className="mt-4 font-serif text-2xl font-medium text-moss">{g.title}</h2>
                 <p className="mt-3 text-sm leading-relaxed text-ink/60">{g.excerpt}</p>
-                <span className="mt-6 inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] text-ink/70 group-hover:text-forest">
+                <span className="mt-6 inline-flex items-center gap-2 text-xs font-medium text-ink/70 group-hover:text-forest">
                   Read <ArrowRight className="h-3 w-3" />
                 </span>
               </Link>
             ))}
           </div>
-          <h2 className="mt-20 font-serif text-3xl text-ink">Tools from the guides</h2>
+          <h2 className="mt-20 font-serif text-3xl font-medium text-moss">Tools from the guides</h2>
         </section>
       )}
 
