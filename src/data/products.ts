@@ -242,6 +242,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "onefinity-abalone-tree-of-life-ring",
+    title: "ONEFINITY Sterling Silver Abalone Shell Tree of Life Ring",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "A round tree of life set over shimmering abalone shell in a rope-twist bezel, on a split 925 sterling silver band engraved inside with \"Love You Forever\".",
+    stylingNotes:
+      "The abalone flashes teal, violet and green against the antiqued silver tree, so it works as an everyday ring with jeans or as a pop of colour with black. It comes in sizes 6 to 10, so check her ring size before ordering.",
+    whoFor:
+      "A loving gift for a wife, mother, grandmother, best friend or daughter, for birthdays, Christmas or an anniversary. It is hypoallergenic and nickel-free, and comes in a gift box with a polishing cloth.",
+    careTip:
+      "Take it off before washing hands, cleaning or swimming so the shell stays bright, polish the silver band with the included cloth, and store it in its box.",
+    amazonUrl: "https://link.amazon/B05LJhBPA",
+    image: {
+      src: "/images/products/onefinity-abalone-tree-of-life-ring.png",
+      alt: "Silver tree of life ring with abalone shell and Love You Forever engraved inside the band",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
