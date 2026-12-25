@@ -347,6 +347,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "johitiya-double-bead-chain-tree-of-life-bracelet",
+    title: "JO.HITIYA 925 Sterling Silver Double Bead Chain Tree of Life Bracelet",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "Two fine 925 sterling silver chains worn as one: a plain cable chain and a satellite chain dotted with polished silver beads, meeting at a small round tree of life charm.",
+    stylingNotes:
+      "Delicate and layered without fuss, it shows at the wrist under a sleeve and stacks well with a watch. The 6.7 inch chain plus a 1.5 inch extender fits most wrists, finished with a lobster clasp and a tiny heart tag. Other designs in the same line include Celtic knot versions.",
+    whoFor:
+      "A dainty everyday gift for a girlfriend, wife, daughter or friend, for birthdays, anniversaries or Valentine's Day. It is hypoallergenic and arrives in a branded gift box, no wrapping needed.",
+    careTip:
+      "Fasten the clasp before putting it away so the two chains don't knot, polish with a soft silver cloth, and keep it dry and away from perfume.",
+    amazonUrl: "https://link.amazon/B0fPWwr3S",
+    image: {
+      src: "/images/products/johitiya-double-bead-chain-tree-of-life-bracelet.png",
+      alt: "Silver double chain bracelet with polished beads and a round tree of life charm",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
