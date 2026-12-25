@@ -43,7 +43,7 @@ export const guides: Guide[] = [
         ],
       },
     ],
-    relatedProducts: ["tree-of-life-pendant-necklace", "family-tree-birthstone-necklace", "jewelry-polishing-cloth"],
+    relatedProducts: ["toupop-tree-of-life-crystal-necklace", "family-tree-birthstone-necklace", "jewelry-polishing-cloth"],
   },
   {
     slug: "nature-jewelry-gifts-under-100",
@@ -103,7 +103,7 @@ export const guides: Guide[] = [
         ],
       },
     ],
-    relatedProducts: ["tree-of-life-pendant-necklace", "acorn-oak-leaf-earrings", "anti-tarnish-pouches"],
+    relatedProducts: ["toupop-tree-of-life-crystal-necklace", "acorn-oak-leaf-earrings", "anti-tarnish-pouches"],
   },
   {
     slug: "how-to-clean-and-store-tree-pendants",
