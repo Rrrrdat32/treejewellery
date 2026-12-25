@@ -221,6 +221,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "helen-de-lete-tree-of-life-open-ring",
+    title: "Helen de Lete Tree of Life Sterling Silver Open Ring",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "A sculptural 925 sterling silver ring: the band spirals up into a tall tree whose branches climb the finger, tipped with small enamelled leaves in turquoise and green.",
+    stylingNotes:
+      "It is a statement piece that covers most of the finger, so let it be the only ring on that hand. At just 3.42 g it is lighter than it looks, and the open spiral adjusts from about size 6 to 10. It suits women and men.",
+    whoFor:
+      "Nature lovers who like bold, artistic jewelry, and anyone shopping for a ring gift without knowing the exact size.",
+    careTip:
+      "Shape the spiral gently with your fingers, not pliers, wipe the silver with a soft cloth while avoiding rubbing the enamel leaves, and take it off for washing up and swimming.",
+    amazonUrl: "https://link.amazon/B0aXWE1bZ",
+    image: {
+      src: "/images/products/helen-de-lete-tree-of-life-open-ring.png",
+      alt: "Silver spiral open ring shaped as a tall tree with small turquoise and green leaves",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
