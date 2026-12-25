@@ -200,6 +200,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "zaxsj-celtic-tree-of-life-ring",
+    title: "Zaxsj Retro Celtic Tree of Life Open Ring in 925 Sterling Silver",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "An oxidized 925 sterling silver wrap ring: a leafy tree of life crown on one end and its roots curling round to meet it on the other, with a vintage, hand-worked look.",
+    stylingNotes:
+      "The open band adjusts to fit roughly sizes 7 to 9, so it is an easy gift when you don't know her ring size. The darkened finish shows off every leaf, and it stacks nicely with plain silver bands or pairs with a tree of life pendant.",
+    whoFor:
+      "A sweet gift for a daughter, mother, wife, sister, grandmother or friend who loves Celtic and nature symbols, for birthdays, anniversaries, Valentine's Day or Christmas. It is hypoallergenic and lead and nickel free.",
+    careTip:
+      "Adjust the band gently and only a little at a time, wipe it with a soft cloth instead of a dip cleaner so the antiqued detail stays dark, and take it off before washing hands or swimming.",
+    amazonUrl: "https://link.amazon/B0bdD08J6",
+    image: {
+      src: "/images/products/zaxsj-celtic-tree-of-life-ring.png",
+      alt: "Oxidized sterling silver open ring shaped as a tree of life with branches and roots",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
