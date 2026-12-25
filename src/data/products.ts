@@ -284,6 +284,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "aniu-tree-of-life-bracelet",
+    title: "Aniu S925 Sterling Silver Tree of Life Bracelet",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "A round openwork tree of life medallion in 925 sterling silver, framed by a rope-twist edge and set between two lengths of fine rolo chain.",
+    stylingNotes:
+      "The medallion is about 0.81 inches across and the whole bracelet weighs just 5 g, so it is comfortable all day. The 6.3 inch chain with a 0.78 inch extender fits most wrists and stacks easily with a watch or bangles. Pair it with a matching tree of life pendant for a set. Longer and abalone shell versions are also available.",
+    whoFor:
+      "An easy, meaningful gift for a mom, wife, sister or friend, for birthdays, anniversaries, Mother's Day or Christmas. It is hypoallergenic, nickel and lead free, and arrives in a gift box.",
+    careTip:
+      "Fasten the clasp before storing so the fine chain does not tangle, polish the openwork gently with a soft silver cloth, and take it off for washing up and swimming.",
+    amazonUrl: "https://link.amazon/B0fkc5LwJ",
+    image: {
+      src: "/images/products/aniu-tree-of-life-bracelet.png",
+      alt: "Sterling silver chain bracelet with a round openwork tree of life medallion",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
