@@ -158,6 +158,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "aniu-inspirational-tree-of-life-necklace",
+    title: "Aniu S925 Sterling Silver Tree of Life Necklace with Inspirational Engraving",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "A round 925 sterling silver disc with a sculpted tree of life on the front and an encouraging message engraved on the back: braver, stronger, smarter and more loved than you know.",
+    stylingNotes:
+      "At about 0.79 inches across and only 5.45 g, it is light enough to wear every day. The 20 inch chain with a 2 inch extender sits neatly at the collarbone. The range also includes gold, abalone shell, moonstone, turquoise, blue opal and jade versions.",
+    whoFor:
+      "A meaningful gift for a wife, mom, daughter, sister or friend who could use a reminder of her strength, for birthdays, graduations, Mother's Day, Valentine's Day or anniversaries. It is hypoallergenic, nickel-free and comes in a gift box.",
+    careTip:
+      "Polish both sides gently with a soft silver cloth so the engraving stays crisp, take it off before swimming or showering, and store it in its box to slow tarnish.",
+    amazonUrl: "https://link.amazon/B0aUFBfCO",
+    image: {
+      src: "/images/products/aniu-inspirational-tree-of-life-necklace.png",
+      alt: "Round silver tree of life pendant, front and engraved inspirational back",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
