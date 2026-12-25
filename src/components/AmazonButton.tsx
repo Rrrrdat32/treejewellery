@@ -21,29 +21,30 @@ export function AmazonButton({
 
   if (!href) {
     const pending = {
-      solid:
-        "inline-flex items-center justify-center gap-2 rounded-full border border-dashed border-ink/25 px-7 py-4 text-xs uppercase tracking-[0.2em] text-ink/45",
-      outline:
-        "inline-flex items-center justify-center gap-2 rounded-full border border-dashed border-ink/25 px-6 py-3 text-xs uppercase tracking-[0.2em] text-ink/45",
-      link: "inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.2em] text-ink/40",
+      solid: "rounded-full border border-dashed border-bark/30 px-6 py-3.5 text-sm",
+      outline: "rounded-full border border-dashed border-bark/30 px-5 py-2.5 text-sm",
+      link: "text-xs",
     }[variant];
     return (
-      <span aria-disabled="true" title="The Amazon link for this piece is being added" className={`${pending} ${className}`}>
+      <span
+        aria-disabled="true"
+        title="The Amazon link for this piece is being added"
+        className={`inline-flex items-center justify-center gap-2 text-bark/60 ${pending} ${className}`}
+      >
+        <span className="h-1.5 w-1.5 rounded-full bg-gold" />
         Amazon link coming soon
       </span>
     );
   }
 
   const styles = {
-    solid:
-      "inline-flex items-center justify-center gap-2 rounded-full bg-forest px-7 py-4 text-xs font-medium uppercase tracking-[0.22em] text-cream transition-colors duration-300 hover:bg-moss",
-    outline:
-      "inline-flex items-center justify-center gap-2 rounded-full border border-forest/70 px-6 py-3 text-xs font-medium uppercase tracking-[0.22em] text-forest transition-colors duration-300 hover:bg-forest hover:text-cream",
-    link: "inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-[0.2em] text-forest transition-colors hover:text-bark",
+    solid: "rounded-full bg-forest px-6 py-3.5 text-sm text-cream hover:bg-moss",
+    outline: "rounded-full border border-forest/40 px-5 py-2.5 text-sm text-forest hover:bg-forest hover:text-cream",
+    link: "text-sm text-forest hover:text-bark",
   }[variant];
 
   return (
-    <a href={href} target="_blank" rel={AFFILIATE_REL} className={`${styles} ${className}`}>
+    <a href={href} target="_blank" rel={AFFILIATE_REL} className={`inline-flex items-center justify-center gap-2 font-medium transition-colors duration-300 ${styles} ${className}`}>
       {label}
       <ArrowUpRight className="h-3.5 w-3.5" />
       <span className="sr-only">(opens Amazon in a new tab)</span>
