@@ -125,7 +125,7 @@ export const products: Product[] = [
     category: "nature-tree-pendants",
     secondaryCategories: ["gifts-under-100"],
     priceTier: "Under $50",
-    badge: "Crystal Pick",
+    badge: "Gift Idea",
     note: "A teardrop of deep purple amethyst wrapped in silver-tone tree of life branches, a slender figure rising from the roots into the crown.",
     stylingNotes:
       "The pendant is about 0.8 x 1.21 inches and hangs from a 20 inch stainless box chain with a 2 inch extender, so it works layered over knitwear or on its own with an open neckline. It also comes in turquoise, moonstone, obsidian, malachite, aventurine, carnelian and rose quartz, in heart, teardrop or crescent shapes.",
@@ -260,7 +260,7 @@ export const products: Product[] = [
     category: "organizers-travel",
     secondaryCategories: ["gifts-under-100"],
     priceTier: "Under $50",
-    badge: "Vanity Favorite",
+    badge: "Editor's Pick",
     note: "An antiqued bronze-tone tree with pierced leaves for earrings, sixteen branches for necklaces and bracelets, a wired bird nest for rings and a round tray at its foot.",
     stylingNotes:
       "Its leaves hold up to 48 pairs of earrings, and the little bird and nest make it read as a sculpture on the dresser. At about 17 x 13.5 x 3 inches it suits a vanity or a bedroom shelf, and the warm bronze sits well beside wood, linen and plants.",
