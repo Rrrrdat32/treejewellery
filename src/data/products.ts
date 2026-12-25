@@ -57,6 +57,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "rnivida-tree-of-life-heart-necklace",
+    title: "Rnivida Tree of Life Heart Pendant Necklace",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Gift Idea",
+    note: "A tree of life framed in an open heart, its leafy branches and twisting roots finished in bright gold tone on a fine curb chain.",
+    stylingNotes:
+      "The heart outline keeps the branches protected and the shape easy to read from a distance. Wear it alone at the collarbone with a V or scoop neck, or layer it under a longer plain chain. It also comes in silver, and in a round frame for a less romantic look.",
+    whoFor:
+      "A sweet, affordable gift for a mother, daughter or best friend: birthdays, anniversaries, or a small 'thinking of you'. Family tree lovers will read the roots and branches as a nod to home.",
+    careTip:
+      "Plated finishes wear with contact: put it on after perfume and lotion, keep it out of water, and polish gently with a dry soft cloth before storing it flat.",
+    amazonUrl: "https://link.amazon/B0a9zzfHG",
+    image: {
+      src: "/images/products/rnivida-tree-of-life-heart-necklace.png",
+      alt: "Rnivida gold tree of life pendant necklace inside an open heart",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
