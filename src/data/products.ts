@@ -137,6 +137,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "loove-tree-of-life-birthstone-earrings",
+    title: "LOOVE S925 Sterling Silver Tree of Life Birthstone Teardrop Earrings",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "Sterling silver tree of life branches wrapped over a faceted teardrop birthstone, on secure leverback hooks. Shown here in sunny citrine, the November stone.",
+    stylingNotes:
+      "Each drop is about 0.43 x 1.25 inches, long enough to catch the light without feeling heavy. Pair them with a tree of life pendant for a matching set, or wear them alone with hair pulled back. Choose the stone by birth month: garnet, amethyst, aquamarine-blue, clear CZ, emerald green, purple, ruby red, peridot, sapphire, pink, citrine or blue.",
+    whoFor:
+      "A personal birthday gift for a mom, wife, sister or friend, chosen by her birth month. Citrine is also the traditional stone for a 13th wedding anniversary. The silver is hypoallergenic, and they come in a gift box with a cleaning cloth.",
+    careTip:
+      "Close the leverbacks before storing, wipe them with the included cloth after wearing, and keep them in the box apart from other pieces so the stones and branches do not scratch.",
+    amazonUrl: "https://link.amazon/B07uqhXs5",
+    image: {
+      src: "/images/products/loove-tree-of-life-birthstone-earrings.png",
+      alt: "Pair of silver tree of life leverback earrings with yellow citrine teardrop stones",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
