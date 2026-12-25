@@ -17,12 +17,21 @@ const tierRank: Record<PriceTier, number> = {
 };
 
 const sortLabels: Record<SortKey, string> = {
-  featured: "Featured",
+  featured: "Featured first",
   newest: "Newest",
   "price-asc": "Price tier: low to high",
   "price-desc": "Price tier: high to low",
   az: "A to Z",
 };
+
+function inTab(p: Product, tab: string) {
+  return (
+    tab === "all" ||
+    (tab === "travel" && p.travel) ||
+    p.category === tab ||
+    (p.secondaryCategories as string[] | undefined)?.includes(tab)
+  );
+}
 
 export function ProductGrid({
   products,
@@ -40,13 +49,7 @@ export function ProductGrid({
 
   const list = useMemo(() => {
     const q = query.trim().toLowerCase();
-    let result = products.filter(
-      (p) =>
-        active === "all" ||
-        (active === "travel" && p.travel) ||
-        p.category === active ||
-        (p.secondaryCategories as string[] | undefined)?.includes(active),
-    );
+    let result = products.filter((p) => inTab(p, active));
     if (q) {
       result = result.filter((p) =>
         [p.title, p.note, p.priceTier, p.badge ?? "", getCategory(p.category)?.name ?? ""]
@@ -78,58 +81,58 @@ export function ProductGrid({
 
   return (
     <div>
-      {tabs.length > 0 && (
-        <div className="-mx-5 overflow-x-auto px-5 sm:mx-0 sm:px-0">
-          <div role="tablist" aria-label="Filter by category" className="flex min-w-max gap-2 border-b border-ink/10">
-            {[{ slug: "all", label: "All" }, ...tabs].map((t) => {
-              const selected = active === t.slug;
-              return (
-                <button
-                  key={t.slug}
-                  role="tab"
-                  aria-selected={selected}
-                  onClick={() => setActive(t.slug)}
-                  className={`relative px-4 py-3 text-xs uppercase tracking-[0.22em] transition-colors ${
-                    selected ? "text-ink" : "text-ink/45 hover:text-ink"
-                  }`}
-                >
-                  {t.label}
-                  {selected && (
-                    <motion.span
-                      layoutId="tab-underline"
-                      className="absolute inset-x-3 -bottom-px h-px bg-gold"
-                      transition={{ duration: reduce ? 0 : 0.35 }}
-                    />
-                  )}
-                </button>
-              );
-            })}
+      <div className="leaf-sm flex flex-col gap-4 bg-white/80 p-3 ring-1 ring-bark/10 lg:flex-row lg:items-center lg:justify-between">
+        {tabs.length > 0 && (
+          <div className="-mx-1 overflow-x-auto px-1">
+            <div role="tablist" aria-label="Filter by category" className="flex min-w-max gap-1.5">
+              {[{ slug: "all", label: "All pieces" }, ...tabs].map((t) => {
+                const selected = active === t.slug;
+                const count = products.filter((p) => inTab(p, t.slug)).length;
+                return (
+                  <button
+                    key={t.slug}
+                    role="tab"
+                    aria-selected={selected}
+                    onClick={() => setActive(t.slug)}
+                    className={`relative rounded-full px-4 py-2 text-sm font-medium transition-colors ${
+                      selected ? "text-cream" : "text-moss/70 hover:bg-sage hover:text-moss"
+                    }`}
+                  >
+                    {selected && (
+                      <motion.span
+                        layoutId="tab-pill"
+                        className="absolute inset-0 rounded-full bg-forest"
+                        transition={{ duration: reduce ? 0 : 0.35, ease: [0.22, 1, 0.36, 1] }}
+                      />
+                    )}
+                    <span className="relative">
+                      {t.label} <span className={selected ? "text-cream/70" : "text-bark/50"}>{count}</span>
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
-        </div>
-      )}
+        )}
 
-      <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <label className="relative flex w-full max-w-sm items-center">
-          <span className="sr-only">Search the edit</span>
-          <SearchIcon className="pointer-events-none absolute left-4 h-4 w-4 text-ink/40" />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search tree of life, lockets, travel case..."
-            className="w-full border border-ink/15 bg-white py-3 pl-11 pr-4 text-sm text-ink placeholder:text-ink/35 focus:border-gold focus:outline-none"
-          />
-        </label>
-        <div className="flex items-center gap-4">
-          <span className="text-xs uppercase tracking-[0.2em] text-ink/45">
-            {list.length} {list.length === 1 ? "piece" : "pieces"}
-          </span>
-          <label className="flex items-center gap-2">
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
+          <label className="relative flex w-full items-center sm:w-72">
+            <span className="sr-only">Search the collection</span>
+            <SearchIcon className="pointer-events-none absolute left-4 h-4 w-4 text-bark/50" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search tree of life, lockets..."
+              className="w-full rounded-full bg-sage/60 py-2.5 pl-11 pr-4 text-sm text-ink placeholder:text-bark/45 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest/30"
+            />
+          </label>
+          <label className="flex items-center">
             <span className="sr-only">Sort</span>
             <select
               value={sort}
               onChange={(e) => setSort(e.target.value as SortKey)}
-              className="border border-ink/15 bg-white px-3 py-3 text-xs uppercase tracking-[0.15em] text-ink focus:border-gold focus:outline-none"
+              className="w-full rounded-full bg-sage/60 px-4 py-2.5 text-sm text-moss focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest/30 sm:w-auto"
             >
               {(Object.keys(sortLabels) as SortKey[]).map((k) => (
                 <option key={k} value={k}>
@@ -141,21 +144,25 @@ export function ProductGrid({
         </div>
       </div>
 
+      <p className="mt-6 font-serif text-sm italic text-bark/70" aria-live="polite">
+        Showing {list.length} {list.length === 1 ? "piece" : "pieces"}
+      </p>
+
       {list.length === 0 ? (
-        <p className="mt-16 text-center font-serif text-2xl text-ink/60">Nothing matches that search yet.</p>
+        <p className="mt-16 text-center font-serif text-2xl text-moss/60">Nothing has grown here yet. Try another search.</p>
       ) : (
-        <motion.div layout={!reduce} className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <motion.div layout={!reduce} className="mt-4 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {list.map((p, i) => (
               <motion.div
                 key={p.slug}
                 layout={!reduce}
-                initial={reduce ? false : { opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={reduce ? undefined : { opacity: 0, scale: 0.98 }}
-                transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                initial={reduce ? false : { opacity: 0, y: 20, scale: 0.97 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={reduce ? undefined : { opacity: 0, scale: 0.95 }}
+                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               >
-                <ProductCard product={p} priority={i < 4} />
+                <ProductCard product={p} priority={i < 3} />
               </motion.div>
             ))}
           </AnimatePresence>
