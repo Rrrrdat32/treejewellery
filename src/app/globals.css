@@ -13,6 +13,21 @@ html {
 
 body {
   @apply bg-cream font-sans text-ink;
+  background-image: radial-gradient(rgba(110, 63, 25, 0.05) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Leaf-shaped frames: two soft corners, two crisp ones. */
+.leaf {
+  border-radius: 2.75rem 0.6rem 2.75rem 0.6rem;
+}
+
+.leaf-alt {
+  border-radius: 0.6rem 2.75rem 0.6rem 2.75rem;
+}
+
+.leaf-sm {
+  border-radius: 1.5rem 0.4rem 1.5rem 0.4rem;
 }
 
 ::selection {
