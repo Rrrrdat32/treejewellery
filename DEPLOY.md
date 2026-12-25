@@ -7,7 +7,7 @@ No custom domain is configured in the code, in middleware or in Vercel.
 
 1. In Vercel, choose **Add New → Project** and import the `treejewellery` GitHub repository.
 2. Framework preset: **Next.js**. Build command, output and install settings can stay on their defaults.
-3. Deploy. Every push to `main` deploys again automatically.
+3. Deploy. The project is live on its `*.vercel.app` address, and every push to `main` deploys again automatically.
 
 ## 2. Environment variables (optional)
 
