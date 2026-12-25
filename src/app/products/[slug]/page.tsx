@@ -10,6 +10,8 @@ import { AmazonButton } from "@/components/AmazonButton";
 import { Disclosure } from "@/components/Disclosure";
 import { Reveal } from "@/components/Reveal";
 import { ShopAllButton } from "@/components/ShopAllButton";
+import { JsonLd } from "@/components/JsonLd";
+import { site } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -45,6 +47,17 @@ export default async function ProductPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: site.url },
+            ...(category ? [{ "@type": "ListItem", position: 2, name: category.name, item: site.url + "/category/" + category.slug }] : []),
+            { "@type": "ListItem", position: category ? 3 : 2, name: product.title, item: site.url + "/products/" + product.slug },
+          ],
+        }}
+      />
       <section className="mx-auto max-w-site px-5 py-12 lg:px-8 lg:py-16">
         <nav aria-label="Breadcrumb" className="text-xs font-medium text-ink/40">
           <Link href="/" className="hover:text-forest">Home</Link>
