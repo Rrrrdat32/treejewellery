@@ -263,6 +263,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "oefcan-moss-leaf-open-ring",
+    title: "Dainty Sterling Silver Leaf Open Ring with Moss Green Cubic Zirconia",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "Two leafy sprigs in solid 925 sterling silver wrap past each other across the finger, set with moss green marquise stones and rows of tiny clear pavé leaves.",
+    stylingNotes:
+      "Fine and low, so it stacks easily with plain bands or sits alone for everyday wear. The open design adjusts around a size 8 to fit most fingers. It also comes in yellow, violet, orange, ruby, green and white opal versions, plus a turquoise feather style.",
+    whoFor:
+      "A fresh, botanical gift for women and teens who love green and garden-inspired jewelry, from stocking stuffers to birthdays and Valentine's Day. It comes in a gift box with a polishing cloth.",
+    careTip:
+      "Open or close the band gently and only a little at a time, polish with the included cloth, and keep it away from lotion and chlorine so the small stones stay bright.",
+    amazonUrl: "https://link.amazon/B0fkyaQvm",
+    image: {
+      src: "/images/products/oefcan-moss-leaf-open-ring.png",
+      alt: "Silver open ring of two leaf sprigs set with moss green and clear stones",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
