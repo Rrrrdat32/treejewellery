@@ -305,6 +305,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "onefinity-abalone-tree-of-life-bracelet",
+    title: "ONEFINITY Sterling Silver Abalone Shell Tree of Life Bracelet",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "A round 925 sterling silver tree of life charm with a rope-twist rim, set over shimmering abalone shell and joined to a fine curb chain on both sides.",
+    stylingNotes:
+      "The charm is about 0.66 x 0.85 inches, and the 7 inch chain with a 2 inch extender fits most wrists. The blue-green shell pairs beautifully with the matching ONEFINITY abalone ring or heart necklace for a coordinated set. It also comes in turquoise, opal, blue crystal, black onyx and a sister tree design.",
+    whoFor:
+      "A thoughtful gift for a mom, wife, grandma, sister or best friend, for birthdays, Christmas or an anniversary. It is hypoallergenic and nickel-free, suits sensitive skin, and arrives in a gift box.",
+    careTip:
+      "Keep the shell away from water, perfume and hand cream, polish only the silver with a soft cloth, and lay it flat in its box so the chain does not tangle.",
+    amazonUrl: "https://link.amazon/B0cjgy6ha",
+    image: {
+      src: "/images/products/onefinity-abalone-tree-of-life-bracelet.png",
+      alt: "Silver chain bracelet with a round tree of life charm over blue-green abalone shell",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
