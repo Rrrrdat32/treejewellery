@@ -217,6 +217,44 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "mygift-bronze-bird-nest-earring-tree",
+    title: "MyGift 14 Inch Bronze Tree Earring Stand with Bird Nest and Tray",
+    category: "organizers-travel",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Vanity Favorite",
+    note: "An antiqued bronze-tone tree with pierced leaves for earrings, sixteen branches for necklaces and bracelets, a wired bird nest for rings and a round tray at its foot.",
+    stylingNotes:
+      "Its leaves hold up to 48 pairs of earrings, and the little bird and nest make it read as a sculpture on the dresser. At about 17 x 13.5 x 3 inches it suits a vanity or a bedroom shelf, and the warm bronze sits well beside wood, linen and plants.",
+    whoFor:
+      "Anyone whose earrings have outgrown the jewelry box. It arrives already assembled, so it makes an easy housewarming, wedding or birthday gift.",
+    careTip:
+      "Dust the leaves with a soft dry brush, keep it away from bathroom steam so the antiqued finish lasts, and hang heavier necklaces on the lower branches so the tree stays balanced.",
+    amazonUrl: "https://link.amazon/B0fSiMO43",
+    image: {
+      src: "/images/products/mygift-bronze-bird-nest-earring-tree.png",
+      alt: "Bronze tree earring stand with leaf earring holders, a bird, a wire nest and a round tray",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
+    slug: "more-less-tree-deer-jewelry-rack",
+    title: "MORE&LESS Branch Jewelry Rack with Deer and Wood Tray",
+    category: "organizers-travel",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Gift Idea",
+    note: "A metal branching tree for necklaces and bracelets, with a small deer standing in the woodland and a tray at the base for rings, studs or a bit of aromatherapy.",
+    stylingNotes:
+      "At roughly 9 x 3.8 x 11.3 inches it is compact enough for a desk, dressing table, nightstand or bathroom counter. It also comes with silver, brass or antique copper trays if you want to match your room.",
+    whoFor:
+      "A thoughtful pick for nature lovers and anyone who wants their everyday chains untangled and on show rather than hidden in a drawer.",
+    careTip:
+      "Wipe the metal with a dry cloth, empty the tray now and then so small pieces don't get lost, and keep perfume and lotions off the branches.",
+    amazonUrl: "https://link.amazon/B0ewTF2GP",
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "wooden-tree-jewelry-stand",
     title: "Wooden Tree Jewelry Stand",
     category: "organizers-travel",
