@@ -175,6 +175,27 @@ export const products: Product[] = [
     addedAt: "2026-12-18",
   },
   {
+    slug: "more-less-antler-jewelry-stand",
+    title: "MORE&LESS Antler Tree Jewelry Display Stand",
+    category: "organizers-travel",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $25",
+    badge: "Gift Idea",
+    note: "A resting deer whose branching antlers become a jewelry tree: hang necklaces and bracelets from the tines and drop rings and studs in the oval tray below.",
+    stylingNotes:
+      "Set it on a dresser, vanity or bedside table where the pieces you wear most stay in sight and untangled. It comes apart into tray and antlers, and some versions add a drawer box. Colours include soft pink, matcha green and white, with gold and silver options too.",
+    whoFor:
+      "Anyone whose chains end up in a knot, teens decorating a room, and a playful small gift for nature and woodland lovers. At about 9.6 x 4.7 x 8.3 inches it suits a compact space.",
+    careTip:
+      "It is lightweight plastic: wipe it with a damp cloth, keep heavy chains spread across several branches, and fasten clasps so pendants hang straight instead of tangling.",
+    amazonUrl: "https://link.amazon/B04bRf60l",
+    image: {
+      src: "/images/products/more-less-antler-jewelry-stand.png",
+      alt: "Pink deer antler jewelry stand holding necklaces, bracelets and rings on an oval tray",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "wooden-tree-jewelry-stand",
     title: "Wooden Tree Jewelry Stand",
     category: "organizers-travel",
