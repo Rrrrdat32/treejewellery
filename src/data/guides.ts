@@ -43,7 +43,7 @@ export const guides: Guide[] = [
         ],
       },
     ],
-    relatedProducts: ["toupop-tree-of-life-crystal-necklace", "family-tree-birthstone-necklace", "jewelry-polishing-cloth"],
+    relatedProducts: ["toupop-tree-of-life-crystal-necklace", "loove-celtic-tree-of-life-necklace", "aniu-inspirational-tree-of-life-necklace"],
   },
   {
     slug: "nature-jewelry-gifts-under-100",
@@ -74,7 +74,7 @@ export const guides: Guide[] = [
         ],
       },
     ],
-    relatedProducts: ["family-tree-birthstone-necklace", "tree-of-life-gift-set", "leaf-charm-bracelet", "ceramic-leaf-ring-dish"],
+    relatedProducts: ["aniu-tree-of-life-bracelet", "loove-tree-of-life-birthstone-earrings", "onefinity-abalone-heart-tree-of-life-necklace", "mygift-bronze-bird-nest-earring-tree"],
   },
   {
     slug: "jewelry-metals-explained",
@@ -103,7 +103,7 @@ export const guides: Guide[] = [
         ],
       },
     ],
-    relatedProducts: ["toupop-tree-of-life-crystal-necklace", "acorn-oak-leaf-earrings", "anti-tarnish-pouches"],
+    relatedProducts: ["loove-celtic-tree-of-life-necklace", "helen-de-lete-tree-of-life-open-ring", "oefcan-moss-leaf-open-ring"],
   },
   {
     slug: "how-to-clean-and-store-tree-pendants",
@@ -133,7 +133,7 @@ export const guides: Guide[] = [
         ],
       },
     ],
-    relatedProducts: ["gentle-jewelry-cleaner", "jewelry-polishing-cloth", "anti-tarnish-pouches", "velvet-travel-jewelry-case"],
+    relatedProducts: ["mygift-bronze-bird-nest-earring-tree", "more-less-antler-jewelry-stand", "onefinity-abalone-tree-of-life-bracelet"],
   },
 ];
 
