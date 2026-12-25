@@ -7,7 +7,7 @@ import { AnimatePresence, motion, useScroll, useMotionValueEvent } from "framer-
 import { BrandLogo } from "./BrandLogo";
 import { ShopAllButton } from "./ShopAllButton";
 import { CloseIcon, MenuIcon } from "./Icons";
-import { mainNav } from "@/lib/site";
+import { mainNav, site } from "@/lib/site";
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -19,7 +19,19 @@ export function Header() {
   useEffect(() => setOpen(false), [pathname]);
 
   return (
-    <header className="sticky top-0 z-40 px-3 pt-3 sm:px-5">
+    <header className="sticky top-0 z-40">
+      <div className="bg-moss px-5 py-2 text-center text-xs text-cream/85">
+        This domain &amp; project is for sale.{" "}
+        <a
+          href={site.group.contactUrl}
+          target="_blank"
+          rel="noopener"
+          className="font-semibold text-gold-light underline underline-offset-2 hover:text-cream"
+        >
+          Contact us
+        </a>
+      </div>
+      <div className="px-3 pt-3 sm:px-5">
       <div
         className={`mx-auto max-w-site rounded-full border bg-cream/85 backdrop-blur-xl transition-all duration-500 ${
           scrolled ? "border-bark/15 shadow-[0_18px_40px_-28px_rgba(47,79,25,0.6)]" : "border-transparent"
@@ -85,6 +97,7 @@ export function Header() {
           </motion.nav>
         )}
       </AnimatePresence>
+      </div>
     </header>
   );
 }
