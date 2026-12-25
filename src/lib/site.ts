@@ -7,10 +7,14 @@ export const site = {
   tagline: "Nature-crafted jewelry and heirloom gifts, chosen with care.",
   description:
     "Tree Jewels is a curated editorial guide to tree of life pendants, botanical lockets and heirloom necklaces, thoughtful gifts under $100, jewelry organizers and the care essentials that keep every piece beautiful.",
-  // Uses the generated *.vercel.app URL until NEXT_PUBLIC_SITE_URL is set (see DEPLOY.md).
+  // Production always uses the custom domain; previews use their own Vercel URL.
   url:
     process.env.NEXT_PUBLIC_SITE_URL ||
-    (vercelHost ? `https://${vercelHost}` : "http://localhost:3000"),
+    (process.env.VERCEL_ENV === "production"
+      ? "https://www.treejewellery.com"
+      : vercelHost
+        ? `https://${vercelHost}`
+        : "http://localhost:3000"),
   group: {
     name: "Ofaba",
     domain: "Ofaba.com",
