@@ -78,6 +78,27 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "loove-celtic-tree-of-life-necklace",
+    title: "LOOVE Celtic Tree of Life Pendant Necklace in S925 Sterling Silver",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $100",
+    badge: "Heirloom Pick",
+    note: "A Celtic tree of life in gold-finished S925 sterling silver, its roots and leafy crown held inside a beaded round frame, on a box chain.",
+    stylingNotes:
+      "At about 1.25 x 0.86 inches it is a confident, medallion-style pendant. The 20 inch box chain (plus a 2 inch extender) lets it fall just below the collarbone over a crew neck or a shirt. It also comes in silver and rose gold, and in gemstone versions such as moonstone, abalone shell, turquoise, obsidian, amethyst and lapis lazuli.",
+    whoFor:
+      "A heartfelt gift for a mother, sister, daughter or partner who loves family and heritage, for birthdays, graduations, Mother's Day or Christmas. Its classic Celtic look suits men too.",
+    careTip:
+      "Polish the gold finish with a soft cloth along the branches, keep it dry and away from perfume, and store it in a pouch so the beaded frame does not scratch other pieces.",
+    amazonUrl: "https://link.amazon/B0hk4tY8A",
+    image: {
+      src: "/images/products/loove-celtic-tree-of-life-necklace.png",
+      alt: "LOOVE gold Celtic tree of life pendant in a beaded round frame on a box chain",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
