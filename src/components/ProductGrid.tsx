@@ -151,7 +151,7 @@ export function ProductGrid({
       {list.length === 0 ? (
         <p className="mt-16 text-center font-serif text-2xl text-moss/60">Nothing has grown here yet. Try another search.</p>
       ) : (
-        <motion.div layout={!reduce} className="mt-4 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+        <motion.div layout={!reduce} className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {list.map((p, i) => (
               <motion.div
