@@ -35,22 +35,26 @@ export interface Product {
 // Starter selection: replace the notes and add amazonUrl (and an image) as each SiteStripe link is collected.
 export const products: Product[] = [
   {
-    slug: "tree-of-life-pendant-necklace",
-    title: "Sterling Silver Tree of Life Pendant Necklace",
+    slug: "toupop-tree-of-life-crystal-necklace",
+    title: "TOUPOP Tree of Life Necklace in 925 Sterling Silver with Crystal",
     category: "nature-tree-pendants",
     secondaryCategories: ["gifts-under-100"],
-    priceTier: "Under $50",
+    priceTier: "Under $100",
     badge: "Editor's Pick",
-    note: "An openwork tree of life in a round frame, branches and roots joined in one continuous circle.",
+    note: "A Celtic tree of life in 14K gold-plated sterling silver, its roots and branches wrapped around a ring of iridescent crystal that flashes blue and violet.",
     stylingNotes:
-      "Wear it alone on an 18 inch chain over a plain crew neck, or shorten it to sit inside an open collar. The round frame keeps the branches from catching on knitwear.",
+      "At about 1 x 0.8 inches the pendant is a gentle statement: let it sit alone on the 18 inch rolo chain over a plain neckline, or use the 2 inch extender to drop it below a crew neck. The gold version warms knitwear in winter; silver and rose gold options suit cooler tones.",
     whoFor:
-      "Anyone marking a new chapter, and a thoughtful gift for a mother, sister or friend who loves nature.",
+      "A meaningful gift for a mother, wife, sister or friend marking a fresh start, a birthday or the holidays. It is also offered in silver, rose gold and white gold with blue, purple and turquoise crystal.",
     careTip:
-      "Polish the branches with a soft cloth and store it flat in its own pouch so the openwork does not bend.",
-    // amazonUrl: "https://amzn.to/...", // paste the SiteStripe link here
+      "Gold plating lasts longest kept dry: take it off before showering or swimming, wipe it with a soft cloth after wear and store it in its own pouch so the crystal ring is not scratched.",
+    amazonUrl: "https://link.amazon/B0gM07fHP",
+    image: {
+      src: "/images/products/toupop-tree-of-life-crystal-necklace.png",
+      alt: "TOUPOP gold tree of life pendant necklace with an iridescent crystal ring",
+    },
     featured: true,
-    addedAt: "2026-12-24",
+    addedAt: "2026-12-25",
   },
   {
     slug: "botanical-locket-necklace",
