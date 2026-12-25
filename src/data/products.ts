@@ -99,6 +99,44 @@ export const products: Product[] = [
     addedAt: "2026-12-25",
   },
   {
+    slug: "onefinity-abalone-heart-tree-of-life-necklace",
+    title: "ONEFINITY Heart Tree of Life Necklace in Sterling Silver with Abalone Shell",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $100",
+    badge: "Gift Idea",
+    note: "A heart-shaped 925 sterling silver pendant with a rope-twist rim, a detailed tree of life over a shimmering abalone shell inlay in blues and greens.",
+    stylingNotes:
+      "At about 0.91 x 1.13 inches it is a gentle, everyday size. The abalone shifts from teal to violet as it moves, so it brightens a plain white tee or a black dress. The line also offers malachite, opal, onyx, turquoise, mother of pearl and family-tree versions for two or three.",
+    whoFor:
+      "A warm gift for a mom, daughter, sister, grandmother or best friend, for Christmas, birthdays or anniversaries. The silver is hypoallergenic and nickel-free, so it suits sensitive skin. It comes in a gift box.",
+    careTip:
+      "Keep the abalone away from water, perfume and harsh cleaners, polish only the silver with a soft cloth, and store it flat in its box so the shell is not knocked.",
+    amazonUrl: "https://link.amazon/B0j46ZNmw",
+    image: {
+      src: "/images/products/onefinity-abalone-heart-tree-of-life-necklace.png",
+      alt: "Silver heart tree of life pendant with a blue-green abalone shell inlay on a chain",
+    },
+    addedAt: "2026-12-25",
+  },
+  {
+    slug: "amethyst-teardrop-tree-of-life-necklace",
+    title: "Tree of Life Amethyst Teardrop Crystal Pendant Necklace",
+    category: "nature-tree-pendants",
+    secondaryCategories: ["gifts-under-100"],
+    priceTier: "Under $50",
+    badge: "Crystal Pick",
+    note: "A teardrop of deep purple amethyst wrapped in silver-tone tree of life branches, a slender figure rising from the roots into the crown.",
+    stylingNotes:
+      "The pendant is about 0.8 x 1.21 inches and hangs from a 20 inch stainless box chain with a 2 inch extender, so it works layered over knitwear or on its own with an open neckline. It also comes in turquoise, moonstone, obsidian, malachite, aventurine, carnelian and rose quartz, in heart, teardrop or crescent shapes.",
+    whoFor:
+      "Crystal lovers and anyone drawn to nature and meaning in their jewelry. It arrives in a gift box with a polishing cloth, ready for birthdays, Christmas, Mother's Day or Valentine's Day.",
+    careTip:
+      "Wipe the setting with the included polishing cloth, keep the stone out of long direct sunlight so amethyst keeps its colour, and take it off before swimming or showering.",
+    amazonUrl: "https://link.amazon/B08c4ZUbG",
+    addedAt: "2026-12-25",
+  },
+  {
     slug: "botanical-locket-necklace",
     title: "Engraved Botanical Locket Necklace",
     category: "nature-tree-pendants",
